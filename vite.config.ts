@@ -5,13 +5,13 @@ import viteReact from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 const config = defineConfig({
-  base: '/sameera-biomolecules/',
+  base: '/biomolecules/',
   resolve: { tsconfigPaths: true },
   plugins: [
     tailwindcss(),
     tanstackStart({
       router: {
-        basepath: '/sameera-biomolecules',
+        basepath: '/biomolecules',
       },
       prerender: {
         enabled: true,
